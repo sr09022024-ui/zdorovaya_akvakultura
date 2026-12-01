@@ -90,6 +90,7 @@
     blogGrid.prepend(card);
   };
 
+  addBlogCard('/blog/prichiny-padezha-foreli/', `<a class="post-open" href="/blog/prichiny-padezha-foreli/"><span class="post-image"><img src="/blog-prichiny-padezha-foreli.png" width="1672" height="941" alt="Форель в бассейне, прибор контроля воды, аэрация, корм и журнал наблюдений" loading="lazy" decoding="async"></span><span class="post-copy"><span class="post-meta"><span>Практика и диагностика</span><span>7 мин чтения</span></span><strong>Основные причины падежа форели в рыбоводных хозяйствах</strong><span class="post-excerpt">Какие факторы повышают отход форели и какие данные помогают установить источник проблемы.</span><span class="post-more">Читать статью <b aria-hidden="true">→</b></span></span></a>`);
   addBlogCard('/blog/kogda-bit-trevogu-pri-othode-ryby/', `<a class="post-open" href="/blog/kogda-bit-trevogu-pri-othode-ryby/"><span class="post-image"><img src="/blog-fish-sampling.png" width="1672" height="941" alt="Рыба и набор для отбора диагностических проб" loading="lazy" decoding="async"></span><span class="post-copy"><span class="post-meta"><span>Диагностика</span><span>12 мин чтения</span></span><strong>Когда бить тревогу при увеличении отхода рыбы и как правильно отбирать пробы</strong><span class="post-excerpt">Когда увеличение отхода требует немедленных действий и как подготовить материал для лабораторной диагностики.</span><span class="post-more">Читать статью <b aria-hidden="true">→</b></span></span></a>`);
   addBlogCard('/blog/kogda-ihtiopatolog-ili-veterinar/', `<a class="post-open" href="/blog/kogda-ihtiopatolog-ili-veterinar/"><span class="post-image"><img src="/blog-ihtiopatolog-ili-veterinar.png" width="1536" height="1024" alt="Бассейн с форелью, инструменты ихтиопатолога и ветеринарного врача" loading="lazy" decoding="async"></span><span class="post-copy"><span class="post-meta"><span>Практика и диагностика</span><span>6 мин чтения</span></span><strong>Когда нужен ихтиопатолог, а когда ветеринарный врач</strong><span class="post-excerpt">Как распределить задачи между специалистами, когда в хозяйстве возникают проблемы со здоровьем рыбы.</span><span class="post-more">Читать статью <b aria-hidden="true">→</b></span></span></a>`);
   addBlogCard('/blog/ihnv-genogruppy-e-i-u/', `<a class="post-open" href="/blog/ihnv-genogruppy-e-i-u/"><span class="post-image"><img src="/blog-ihnv-forel.png" width="1672" height="941" alt="Экспериментальный аквариум с молодью форели, образцами и графиком наблюдений" loading="lazy" decoding="async"></span><span class="post-copy"><span class="post-meta"><span>Вирусные болезни</span><span>9 мин чтения</span></span><strong>IHNV у радужной форели: что показал эксперимент с геногруппами E и U</strong><span class="post-excerpt">Главные результаты исследования и практические выводы для контроля рисков на хозяйстве.</span><span class="post-more">Читать статью <b aria-hidden="true">→</b></span></span></a>`);
@@ -98,10 +99,15 @@
   addBlogCard('/blog/ihnv-v-rossii-molekulyarnaya-epidemiologiya/', `<a class="post-open" href="/blog/ihnv-v-rossii-molekulyarnaya-epidemiologiya/"><span class="post-image"><img src="/blog-ihnv-rossia-genetika.png" width="1672" height="941" alt="Радужная форель, генетическое дерево и маршруты распространения вируса" loading="lazy" decoding="async"></span><span class="post-copy"><span class="post-meta"><span>Вирусные болезни</span><span>9 мин чтения</span></span><strong>IHNV в России: что показал генетический анализ изолятов форели</strong><span class="post-excerpt">Две геногруппы, вероятные пути заноса вируса и выводы для биобезопасности хозяйств.</span><span class="post-more">Читать статью <b aria-hidden="true">→</b></span></span></a>`);
   if (blogGrid) {
     const count = document.querySelector('.hero-facts span');
-    if (count) count.textContent = '12 материалов';
+    if (count) count.textContent = '13 материалов';
   }
 
   const articleConnections = {
+    '/blog/prichiny-padezha-foreli/': [
+      ['/diagnostika-zabolevaniy-ryb/', 'Диагностика заболеваний рыб: определить причину проблемы'],
+      ['/konsultaciya-ihtiopatologa/', 'Консультация ихтиопатолога при росте отхода'],
+      ['/blog/kogda-bit-trevogu-pri-othode-ryby/', 'Когда бить тревогу при увеличении отхода рыбы и как правильно отбирать пробы']
+    ],
     '/blog/kogda-ihtiopatolog-ili-veterinar/': [
       ['/diagnostika-zabolevaniy-ryb/', 'Диагностика заболеваний рыб: определить причину проблемы'],
       ['/konsultaciya-ihtiopatologa/', 'Консультация ихтиопатолога — оценить ситуацию и дальнейшие шаги'],
