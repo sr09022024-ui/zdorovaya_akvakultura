@@ -32,6 +32,7 @@
       links: [
         ['/uslugi-ihtiopatologa/', 'Все услуги'],
         ['/konsultaciya-ihtiopatologa/', 'Консультация ихтиопатолога'],
+        ['/diagnostika-zabolevaniy-ryb/', 'Диагностика заболеваний рыб'],
         ['/audit-biobezopasnosti-rybovodnogo-hozyaystva/', 'Аудит биобезопасности'],
         ['/soprovozhdenie-rybovodnogo-hozyaystva/', 'Сопровождение хозяйства']
       ]
