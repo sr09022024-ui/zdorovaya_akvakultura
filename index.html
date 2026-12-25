@@ -281,7 +281,7 @@
       .hero-grid{position:relative!important;z-index:2!important;display:grid!important;grid-template-columns:1fr!important;min-height:clamp(570px,72vw,650px)!important}
       .hero-copy{width:60%!important;max-width:590px!important;align-self:center!important;padding:50px 0 58px!important}
       .hero-art{display:none!important}
-      .hero h1{font-size:clamp(40px,5.5vw,56px)!important;margin:13px 0 18px!important}
+      .hero h1{font-size:clamp(30px,5vw,48px)!important;margin:13px 0 18px!important}
       .hero-offer{font-size:clamp(14px,1.75vw,17px)!important;line-height:1.5!important;margin-bottom:22px!important}
       .hero .bonus-note{margin-top:17px!important;padding:12px 14px!important;font-size:12px!important;background:rgba(249,253,250,.9)!important;backdrop-filter:blur(4px)}
       .hero .wave{display:block!important}
@@ -293,7 +293,7 @@
       .hero-grid{position:relative!important;z-index:2!important;display:grid!important;grid-template-columns:1fr!important;min-height:clamp(680px,190vw,760px)!important;align-items:start!important}
       .hero-copy{width:100%!important;max-width:none!important;padding:34px 0 250px!important}
       .hero-art{display:none!important}
-      .hero h1{font-size:clamp(34px,10vw,42px)!important;line-height:1.04!important;margin:11px 0 15px!important}
+      .hero h1{font-size:clamp(28px,8.5vw,40px)!important;line-height:1.08!important;margin:11px 0 15px!important}
       .hero-offer{max-width:100%!important;font-size:clamp(13px,3.45vw,15px)!important;line-height:1.45!important;margin-bottom:17px!important}
       .hero .cta-row{gap:8px!important}
       .hero .btn{padding:11px 13px!important;font-size:11px!important}
@@ -322,6 +322,20 @@
       #reviews .section-head h2,#faq .section-head h2{white-space:normal!important}
     }
 
+    .hero h1{text-wrap:balance}
+    @media(min-width:1001px){
+      .hero h1{font-size:clamp(44px,4.35vw,54px);max-width:100%}
+    }
+    .hero .cta-row{align-items:flex-start}
+    .hero-request{display:grid;gap:7px;max-width:100%}
+    .hero-request small{font-size:13px;color:var(--muted);text-align:center}
+    .hero-request .btn{white-space:normal;text-align:center}
+    @media(max-width:580px){
+      .hero-request small{font-size:12px}
+    }
+    @media(max-width:440px){
+      .hero-request,.hero .cta-row > .btn{width:100%}
+    }
     .footer-requisites{color:inherit!important}
   </style>
 <link rel="stylesheet" href="/assets/request-form.css?v=20261116-name">
@@ -331,7 +345,17 @@
   <div class="topbar"></div>
   <header><div class="shell nav"><a href="#top" class="brand"><span class="brand-mark"><img src="logo-healthy-aquaculture-v2.webp" width="682" height="669" alt="Логотип Здоровая Аквакультура" decoding="async"></span><span class="brand-name">Здоровая<br>Аквакультура</span></a><nav class="navlinks" aria-label="Основная навигация"><a href="/uslugi-ihtiopatologa/">Услуги</a><a href="/#trust">Преимущества</a><a href="/#cooperation">Этапы</a><a href="/#tariffs">Тарифы</a><a href="/#reviews">Отзывы</a><a href="/#faq">FAQ</a><a href="/blog/">Блог</a><a href="/#contacts">Контакты</a></nav><a href="/uslugi-ihtiopatologa/" class="nav-blog-mobile">Услуги</a><a href="/blog/" class="nav-blog-mobile">Блог</a><a href="/zayavka/" class="btn primary" data-open-request>Консультация</a></div></header>
   <main id="top">
-    <section class="hero"><img class="hero-bg-image" src="hero-svetlana-aquaculture.webp" width="1586" height="992" alt="Ихтиопатолог Светлана Рудакова на рыбоводном хозяйстве" fetchpriority="high" decoding="async"><div class="shell hero-grid"><div class="hero-copy"><div class="eyebrow">Ихтиопатология · биобезопасность · аналитика</div><h1>Ихтиопатолог <em>для рыбоводных хозяйств</em></h1><p class="hero-offer">Диагностика рисков и биобезопасность для рыбоводных хозяйств. Помогаем выявить причины заболеваний, снизить риск потерь и выстроить систему профилактики с учётом условий конкретного хозяйства.</p><div class="cta-row"><a class="btn primary" href="/zayavka/" data-open-request>Записаться на бесплатную консультацию <span class="arrow">→</span></a><a class="btn outline" href="https://t.me/svrd_71">Telegram: @svrd_71</a></div><div class="bonus-note"><span class="bonus-icon">✓</span><span><b>Бонус после консультации:</b> чек-лист «Как поддерживать эффективность работы вашего дезковрика».</span></div></div><div class="hero-art" aria-label="Светлана Рудакова"><div class="hero-media"><img src="hero-svetlana-aquaculture.webp" width="1586" height="992" alt="Светлана Рудакова, ихтиопатолог-вирусолог" fetchpriority="high" decoding="async"><span class="hero-media-label">Светлана Рудакова · ихтиопатолог</span></div></div></div><div class="wave"></div></section>
+    <section class="hero"><img class="hero-bg-image" src="hero-svetlana-aquaculture.webp" width="1586" height="992" alt="Ихтиопатолог Светлана Рудакова на рыбоводном хозяйстве" fetchpriority="high" decoding="async"><div class="shell hero-grid"><div class="hero-copy"><div class="eyebrow">Ихтиопатология · биобезопасность · аналитика</div>
+        <h1>Ихтиопатолог <em>для предприятий аквакультуры и рыбоводных хозяйств</em></h1>
+        <p class="hero-offer">Помогаю форелевым хозяйствам, рыбоводным заводам, садковым комплексам и предприятиям с УЗВ установить причины гибели рыбы, сократить производственные потери и предупредить вспышки заболеваний. Работаю онлайн и с выездом по России.</p>
+        <div class="cta-row">
+          <div class="hero-request">
+            <a class="btn primary" href="/zayavka/" data-open-request aria-describedby="hero-consultation">Обсудить ситуацию на хозяйстве <span class="arrow" aria-hidden="true">→</span></a>
+            <small id="hero-consultation">Первичная консультация бесплатна</small>
+          </div>
+          <a class="btn outline" href="https://t.me/svrd_71">Telegram: @svrd_71</a>
+        </div>
+        <div class="bonus-note"><span class="bonus-icon">✓</span><span><b>Бонус после консультации:</b> чек-лист «Как поддерживать эффективность работы вашего дезковрика».</span></div></div><div class="hero-art" aria-label="Светлана Рудакова"><div class="hero-media"><img src="hero-svetlana-aquaculture.webp" width="1586" height="992" alt="Светлана Рудакова, ихтиопатолог-вирусолог" fetchpriority="high" decoding="async"><span class="hero-media-label">Светлана Рудакова · ихтиопатолог</span></div></div></div><div class="wave"></div></section>
 
     <section class="section white" id="services"><div class="shell"><div class="section-head"><div><div class="eyebrow">Услуги</div><h2>Помощь ихтиопатолога на любом этапе работы хозяйства</h2></div><p>От первичного разбора ситуации до диагностики, аудита биобезопасности и регулярного сопровождения.</p></div><div class="services"><article class="service"><span class="service-kicker">Первичный разбор</span><h3>Консультация ихтиопатолога</h3><p>Помогаем оценить ситуацию, собрать исходные данные и выбрать дальнейший формат работы.</p><a class="service-link" href="/konsultaciya-ihtiopatologa/">Консультация ихтиопатолога</a></article><article class="service"><span class="service-kicker">Причины проблем</span><h3>Диагностика заболеваний рыб</h3><p>Разбираем симптомы, условия содержания и исследования, чтобы определить вероятные причины неблагополучия.</p><a class="service-link" href="/diagnostika-zabolevaniy-ryb/">Диагностика заболеваний рыб</a></article><article class="service"><span class="service-kicker">Профилактика</span><h3>Аудит биобезопасности</h3><p>Находим уязвимые места в процессах хозяйства и формируем приоритетные меры защиты.</p><a class="service-link" href="/audit-biobezopasnosti-rybovodnogo-hozyaystva/">Аудит биобезопасности</a></article><article class="service"><span class="service-kicker">Регулярная поддержка</span><h3>Сопровождение хозяйства</h3><p>Помогаем внедрять рекомендации, контролировать показатели и корректировать действия по ходу работы.</p><a class="service-link" href="/soprovozhdenie-rybovodnogo-hozyaystva/">Сопровождение хозяйства</a></article></div></div></section>
 
