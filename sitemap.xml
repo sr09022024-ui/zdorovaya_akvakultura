@@ -26,9 +26,27 @@
   </url>
   <url>
     <loc>https://zdorovaya-akvakultura.ru/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zdorovaya-akvakultura.ru/blog/othod-molodi-foreli/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zdorovaya-akvakultura.ru/blog/vyezd-ihtiopatologa-na-predpriyatie/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zdorovaya-akvakultura.ru/blog/ekonomicheskie-poteri-ot-zabolevaniy-ryb/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://zdorovaya-akvakultura.ru/blog/ihnv-genogruppy-e-i-u/</loc>

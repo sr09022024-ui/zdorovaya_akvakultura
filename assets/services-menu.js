@@ -99,7 +99,7 @@
   addBlogCard('/blog/ihnv-v-rossii-molekulyarnaya-epidemiologiya/', `<a class="post-open" href="/blog/ihnv-v-rossii-molekulyarnaya-epidemiologiya/"><span class="post-image"><img src="/blog-ihnv-rossia-genetika.png" width="1672" height="941" alt="Радужная форель, генетическое дерево и маршруты распространения вируса" loading="lazy" decoding="async"></span><span class="post-copy"><span class="post-meta"><span>Вирусные болезни</span><span>9 мин чтения</span></span><strong>IHNV в России: что показал генетический анализ изолятов форели</strong><span class="post-excerpt">Две геногруппы, вероятные пути заноса вируса и выводы для биобезопасности хозяйств.</span><span class="post-more">Читать статью <b aria-hidden="true">→</b></span></span></a>`);
   if (blogGrid) {
     const count = document.querySelector('.hero-facts span');
-    if (count) count.textContent = '13 материалов';
+    if (count) count.textContent = `${blogGrid.querySelectorAll('.post-card').length} материалов`;
   }
 
   const articleConnections = {
